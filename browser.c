@@ -146,7 +146,7 @@ int main() {
     char* text_for_drawing;
 
     printf("Setting connection parameters...");
-    curl_easy_setopt(curl, CURLOPT_URL, "file://index.html"); // file:///home/fedor/Документы/Work/C/my_browser/index.html
+    curl_easy_setopt(curl, CURLOPT_URL, "file://index.html"); 
     // curl_easy_setopt(curl, CURLOPT_VERBOSE, 1L);
     curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, write_to_html);
     curl_easy_setopt(curl, CURLOPT_WRITEDATA, &my_html);
